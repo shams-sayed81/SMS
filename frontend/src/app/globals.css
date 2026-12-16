@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #276B52;
+  --color-primary-hover: #173D32;
+  --color-primary-deep: #173D32;
+  --color-primary-soft: #DDE9DF;
+  --color-secondary: #3F8065;
+
+  --color-bg-canvas: #F8F7F2;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-elevated: #F3F1EA;
+  --color-sand: #EDE8DD;
+
+  --color-text-primary: #242A28;
+  --color-text-secondary: #525C58;
+  --color-text-muted: #77817B;
+
+  --color-border: #E2E0D8;
+  --color-divider: #ECEAE3;
+
+  --color-success: #23845B;
+  --color-success-bg: #E5F3EC;
+  --color-warning: #C58B35;
+  --color-warning-bg: #FBF3E4;
+  --color-error: #C84C4C;
+  --color-error-bg: #FBEAEA;
+  --color-info: #4779A8;
+  --color-info-bg: #EAF2F8;
+}
+
+.dark {
+  --color-primary: #3F8065;
+  --color-primary-hover: #4E9678;
+  --color-primary-deep: #0F2921;
+  --color-primary-soft: #1B382E;
+  --color-secondary: #54997C;
+
+  --color-bg-canvas: #111514;
+  --color-bg-surface: #181D1B;
+  --color-bg-elevated: #202724;
+  --color-sand: #252C29;
+
+  --color-text-primary: #F2F4F3;
+  --color-text-secondary: #B4BDB9;
+  --color-text-muted: #7E8883;
+
+  --color-border: #2B3330;
+  --color-divider: #232A27;
+
+  --color-success: #2EA572;
+  --color-success-bg: #153326;
+  --color-warning: #D99E46;
+  --color-warning-bg: #362914;
+  --color-error: #DF6363;
+  --color-error-bg: #381919;
+  --color-info: #6394C4;
+  --color-info-bg: #17293B;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-deep: var(--color-primary-deep);
+  --color-primary-soft: var(--color-primary-soft);
+  --color-canvas: var(--color-bg-canvas);
+  --color-surface: var(--color-bg-surface);
+  --color-elevated: var(--color-bg-elevated);
+  --color-sand: var(--color-sand);
+  --color-ink: var(--color-text-primary);
+  --color-ink-secondary: var(--color-text-secondary);
+  --color-ink-muted: var(--color-text-muted);
+  --color-border-base: var(--color-border);
+  --color-divider: var(--color-divider);
+  --color-success: var(--color-success);
+  --color-success-bg: var(--color-success-bg);
+  --color-warning: var(--color-warning);
+  --color-warning-bg: var(--color-warning-bg);
+  --color-error: var(--color-error);
+  --color-error-bg: var(--color-error-bg);
+  --color-info: var(--color-info);
+  --color-info-bg: var(--color-info-bg);
+}
+
+body {
+  background-color: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: toast-in 0.22s ease-out;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.3s ease-out both;
+}
+
+.animate-stagger > * {
+  animation: fade-in-up 0.3s ease-out both;
+}
+
+.animate-stagger > *:nth-child(1) {
+  animation-delay: 0ms;
+}
+.animate-stagger > *:nth-child(2) {
+  animation-delay: 40ms;
+}
+.animate-stagger > *:nth-child(3) {
+  animation-delay: 80ms;
+}
+.animate-stagger > *:nth-child(4) {
+  animation-delay: 120ms;
+}
+.animate-stagger > *:nth-child(5) {
+  animation-delay: 160ms;
+}
+.animate-stagger > *:nth-child(n + 6) {
+  animation-delay: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-toast-in,
+  .animate-fade-in-up,
+  .animate-stagger > * {
+    animation: none;
+  }
+}

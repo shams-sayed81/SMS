@@ -1,0 +1,21 @@
+{
+  "@@locale": "ar",
+  "appTitle": "نظام إدارة المدارس",
+  "welcomeBack": "مرحباً بعودتك",
+  "login": "تسجيل الدخول",
+  "emailOrPhone": "البريد الإلكتروني أو رقم الجوال",
+  "password": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "home": "الرئيسية",
+  "academics": "الشؤون الأكاديمية",
+  "fees": "الرسوم",
+  "messages": "الرسائل",
+  "more": "المزيد",
+  "notifications": "الإشعارات",
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "theme": "المظهر",
+  "darkMode": "الوضع الداكن",
+  "lightMode": "الوضع الفاتح",
+  "logout": "تسجيل الخروج"
+}

@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appTitle": "School Management System",
+  "welcomeBack": "Welcome Back",
+  "login": "Sign In",
+  "emailOrPhone": "Email or Mobile Number",
+  "password": "Password",
+  "forgotPassword": "Forgot Password?",
+  "home": "Home",
+  "academics": "Academics",
+  "fees": "Fees",
+  "messages": "Messages",
+  "more": "More",
+  "notifications": "Notifications",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "logout": "Sign Out"
+}
