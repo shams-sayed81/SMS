@@ -40,3 +40,27 @@ composer install
 php artisan migrate --seed
 php artisan test
 ```
+
+## Demo Accounts
+
+Running `php artisan migrate --seed` loads `DemoDataSeeder`, which creates a demo tenant (`demo-school`) with realistic, click-through-ready data and one login per role. All demo accounts share the password:
+
+```
+Passw0rd!
+```
+
+| Role | Email | Notes |
+|---|---|---|
+| School Admin | `admin.demo@sms.test` | Full tenant administration |
+| Teacher (Math) | `teacher.demo@sms.test` | Homeroom + grading demo data |
+| Teacher (Science) | `teacher2.demo@sms.test` | Second subject/teacher for cross-checks |
+| Student | `student.demo@sms.test` | Richest demo data (grades, assignments, library loans, health records) |
+| Student | `student2.demo@sms.test` – `student5.demo@sms.test` | Additional students, incl. siblings used for parent/sibling scenarios |
+| Parent | `parent.demo@sms.test` | One linked child |
+| Parent | `parent2.demo@sms.test` | Two linked children (siblings) |
+| HR Manager | `hr.demo@sms.test` | Staff records, leave requests/approvals |
+| Librarian | `librarian.demo@sms.test` | Library catalog & loans |
+| Inventory Officer | `inventory.demo@sms.test` | Asset/inventory tracking |
+| Nurse | `nurse.demo@sms.test` | Student health records |
+
+Log in at `/[locale]/login` (e.g. `/en/login` or `/ar/login`) with any email above and the shared password. The seeder is safe to re-run — it skips automatically if the `demo-school` tenant already exists.
